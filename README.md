@@ -4,6 +4,10 @@
 
 ## Where it stands (2026-12-23)
 
+<!-- where it stands: copied by Lanes from the front page's row; change the row, not this line -->
+**Newest (2026-12-17):** Reinstalled and tried the close-up camera: it blacks out the whole game, menus included, so the camera rule must switch on in play only.
+<!-- /where it stands -->
+
 - **Early work: not in a headset yet, and nothing to download.** The game runs in a window with our files in it, and starts and
   gets into play by itself.
 - We can change the game's own camera rules, and a camera of our choosing has followed the Prince in normal play.

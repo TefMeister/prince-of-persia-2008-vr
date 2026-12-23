@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; one search found no VR mod (an old 3D Vision fix only). Nothing new.
+**Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty; watch check only: no VR mod of this game found; MonsterDeadWood lists an Assassin's Creed 1 VR (same engine family) in a Discord thread only, worth asking about when the first-person camera is the next step. Nothing new for our own work.
+
+_Previous: **Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; one search found no VR mod (an old 3D Vision fix only). Nothing new._
 
 _Previous: **Last `/gr` pass: 2026-11-07 (estate sweep) — CHECK-IN.** Inbox empty; one combined search found no VR mod for Prince of Persia (2008) by anyone else. Nothing new._
 

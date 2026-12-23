@@ -12,9 +12,7 @@ as a stretch target once the core is solid.
 ## What this will be
 
 The Prince of Persia (2008) engine is a proprietary Ubisoft Montreal
-in-house engine (its public name, if any, is not yet confirmed — engine
-research has not started). This mod's approach — injection method, renderer
-API, and patch points — will be worked out from scratch via reverse
+in-house engine. This mod's approach is worked out from scratch via reverse
 engineering, and documented as we go. The playable mod is almost the
 by-product; the real goal is the knowledge gained on the way there, written
 down and shared so anyone can do the same for any game — see the
@@ -26,7 +24,7 @@ and the cross-engine
 
 - Your own legitimate copy of **Prince of Persia (2008)** (this mod contains
   **no** game files).
-- A PC VR headset (target runtime TBD as engine research progresses).
+- A PC VR headset, once there is something to play.
 
 ## The folders for Prince of Persia (2008) VR
 
